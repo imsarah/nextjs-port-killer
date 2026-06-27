@@ -1,0 +1,19 @@
+# Windows shortcuts contain a machine-specific absolute path.
+# Generate your own locally with: New-Shortcut.ps1
+*.lnk
+
+# Windows / OS cruft
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# Editors / IDEs
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Logs & temp
+*.log
+*.tmp
